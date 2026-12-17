@@ -1,0 +1,256 @@
+# `zh-HK` · plugin_renders · `renders`
+
+[`zh-HK`](../README.md) · [All locales](../../README.md) · 250 of 713 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `renders.calendars.upcoming_events` | Upcoming Events | English | [line 10](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L10) |
+| `renders.days_left_year.board.days_gone` | days gone | English | [line 16](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L16) |
+| `renders.days_left_year.board.to_go` | to go | English | [line 17](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L17) |
+| `renders.netatmo_weather_station.outdoor_temp` | Outdoor Temp. | English | [line 41](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L41) |
+| `renders.netatmo_weather_station.outdoor_temp_short` | Outdoor | English | [line 42](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L42) |
+| `renders.netatmo_weather_station.conditions.hot_humid` | Hot & Humid | English | [line 77](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L77) |
+| `renders.netatmo_weather_station.conditions.hot_dry` | Hot & Dry | English | [line 78](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L78) |
+| `renders.netatmo_weather_station.conditions.mild_humid` | Mild & Humid | English | [line 79](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L79) |
+| `renders.netatmo_weather_station.conditions.pleasant` | Pleasant | English | [line 80](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L80) |
+| `renders.netatmo_weather_station.conditions.cool_humid` | Cool & Humid | English | [line 81](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L81) |
+| `renders.netatmo_weather_station.conditions.cool_dry` | Cool & Dry | English | [line 82](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L82) |
+| `renders.netatmo_weather_station.conditions.no_data` | No data | English | [line 83](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L83) |
+| `renders.netatmo_weather_station.humidity` | Humidity | English | [line 91](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L91) |
+| `renders.netatmo_weather_station.warmer_than_outdoors` | %{degrees}° warmer than outdoors | English | [line 92](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L92) |
+| `renders.netatmo_weather_station.cooler_than_outdoors` | %{degrees}° cooler than outdoors | English | [line 93](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L93) |
+| `renders.netatmo_weather_station.same_as_outdoors` | Same as outdoors | English | [line 94](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L94) |
+| `renders.netatmo_weather_station.air.good` | Fresh | English | [line 96](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L96) |
+| `renders.netatmo_weather_station.air.elevated` | Open a window | English | [line 97](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L97) |
+| `renders.netatmo_weather_station.air.high` | Air it out | English | [line 98](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L98) |
+| `renders.parcel.board.delivering` | delivering | English | [line 127](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L127) |
+| `renders.parcel.board.in_transit` | in transit | English | [line 128](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L128) |
+| `renders.weather.tempest.conditions.extreme_rain` | Extreme Rain | English | [line 147](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L147) |
+| `renders.weather.tempest.conditions.heavy_rain` | Heavy Rain | English | [line 149](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L149) |
+| `renders.weather.tempest.conditions.light_rain` | Light Rain | English | [line 150](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L150) |
+| `renders.weather.tempest.conditions.moderate_rain` | Moderate Rain | English | [line 151](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L151) |
+| `renders.weather.tempest.conditions.snow_likely` | Snow Likely | English | [line 156](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L156) |
+| `renders.weather.tempest.conditions.very_heavy_rain` | Very Heavy Rain | English | [line 160](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L160) |
+| `renders.weather.dew_point` | Dew Point | English | [line 317](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L317) |
+| `renders.weather.dew_point_short` | Dew Pt | English | [line 318](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L318) |
+| `renders.weather.precip_chance` | Chance | English | [line 319](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L319) |
+| `renders.ai_dashboard.out_of_credit.own_api_key_off` | Or turn on "Use my own AI key" in this dashboard's settings. | English | [line 388](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L388) |
+| `renders.ai_dashboard.ai_key_refused.title` | Your AI provider refused your key | English | [line 390](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L390) |
+| `renders.days_left_until.today` | Today: %{date} | English | [line 392](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L392) |
+| `renders.days_left_until.target` | Target: %{date} | English | [line 393](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L393) |
+| `renders.days_left_until.title` | Days Left Until... | English | [line 394](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L394) |
+| `renders.mashup.empty_slot_message` | Please add a plugin to this mashup. | English | [line 422](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L422) |
+| `renders.mashup.empty_slot_title` | Empty Slot | English | [line 423](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L423) |
+| `renders.mashup.failed_message` | Something went wrong with the %{plugin} plugin. Please check your plugin settings or cont… | English | [line 424](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L424) |
+| `renders.mashup.failed_title` | Mashup Generation Failed | English | [line 425](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L425) |
+| `renders.mashup.paused_message` | The %{plugin} plugin was paused after repeated render errors. Fix its settings and reset … | English | [line 426](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L426) |
+| `renders.mashup.paused_title` | Plugin Paused | English | [line 427](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L427) |
+| `renders.rss_feed.no_content` | No Content | English | [line 441](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L441) |
+| `renders.rss_feed.parse_error_message` | Message: %{message} | English | [line 442](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L442) |
+| `renders.rss_feed.parse_error_title` | Error while parsing RSS content | English | [line 443](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L443) |
+| `renders.rss_feed.response_code` | Response Code: %{code} | English | [line 444](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L444) |
+| `renders.rss_feed.title` | RSS Feed | English | [line 445](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L445) |
+| `renders.statuspage.invalid_url` | Invalid URL | English | [line 447](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L447) |
+| `renders.statuspage.unreachable` | Could not be reached | English | [line 448](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L448) |
+| `renders.statuspage.last_incident` | Last Incident: %{time} | English | [line 449](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L449) |
+| `renders.statuspage.scheduled` | Scheduled: %{date} | English | [line 450](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L450) |
+| `renders.statuspage.title` | Status Pages | English | [line 451](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L451) |
+| `renders.todoist.groups.no_date` | No date | English | [line 454](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L454) |
+| `renders.todoist.groups.no_deadline` | No deadline | English | [line 455](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L455) |
+| `renders.todoist.groups.no_label` | No label | English | [line 456](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L456) |
+| `renders.todoist.groups.overdue` | Overdue | English | [line 457](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L457) |
+| `renders.todoist.groups.priority` | Priority %{priority} | English | [line 458](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L458) |
+| `renders.apple_photos.setup_album` | Please set up your album. | English | [line 460](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L460) |
+| `renders.asana.due` | due %{date} | English | [line 462](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L462) |
+| `renders.beehiiv.click_rate` | Click Rate | English | [line 464](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L464) |
+| `renders.beehiiv.clicks` | Clicks | English | [line 465](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L465) |
+| `renders.beehiiv.open` | Open | English | [line 466](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L466) |
+| `renders.beehiiv.open_rate` | Open Rate | English | [line 467](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L467) |
+| `renders.beehiiv.recipients` | Recipients | English | [line 468](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L468) |
+| `renders.beehiiv.spam_complaints` | Spam Complaints | English | [line 469](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L469) |
+| `renders.beehiiv.subject` | Subject | English | [line 470](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L470) |
+| `renders.beehiiv.unsubscribes` | Unsubscribes | English | [line 471](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L471) |
+| `renders.bible_verses.daily_scripture` | Daily Scripture | English | [line 473](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L473) |
+| `renders.bible_verses.word_of_god` | Word of God | English | [line 474](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L474) |
+| `renders.bitcoin_wallet_balance.change_7_days` | 7 day change | English | [line 476](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L476) |
+| `renders.bitcoin_wallet_balance.change_90_days` | 90 day change | English | [line 477](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L477) |
+| `renders.bitcoin_wallet_balance.title` | Bitcoin Wallet | English | [line 478](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L478) |
+| `renders.changelog.title` | TRMNL News | English | [line 480](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L480) |
+| `renders.clicky.metrics.mins_on_page` | Mins On Page | English | [line 483](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L483) |
+| `renders.clicky.metrics.pageviews` | Pageviews | English | [line 484](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L484) |
+| `renders.clicky.metrics.visitors` | Visitors | English | [line 485](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L485) |
+| `renders.close.via` | via %{user} | English | [line 487](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L487) |
+| `renders.coinmarketcap.daily_change` | Daily Change | English | [line 489](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L489) |
+| `renders.convertkit_analytics.account_dashboard` | Account dashboard | English | [line 491](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L491) |
+| `renders.convertkit_analytics.click_rate` | Click rate | English | [line 492](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L492) |
+| `renders.convertkit_analytics.clicks` | Clicks | English | [line 493](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L493) |
+| `renders.convertkit_analytics.metric` | Metric | English | [line 494](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L494) |
+| `renders.convertkit_analytics.open_rate` | Open rate | English | [line 495](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L495) |
+| `renders.convertkit_analytics.products_sold` | Products Sold | English | [line 496](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L496) |
+| `renders.convertkit_analytics.recipients` | Recipients | English | [line 497](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L497) |
+| `renders.convertkit_analytics.status` | Status | English | [line 498](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L498) |
+| `renders.convertkit_analytics.subscribers` | Subscribers | English | [line 499](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L499) |
+| `renders.convertkit_analytics.unsubscribes` | Unsubscribes | English | [line 500](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L500) |
+| `renders.convertkit_analytics.value` | Value | English | [line 501](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L501) |
+| `renders.days_left_retirement.progress` | Progress | English | [line 503](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L503) |
+| `renders.days_left_retirement.title` | Progress To Retirement | English | [line 504](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L504) |
+| `renders.days_left_retirement.weeks_left` | Weeks left | English | [line 505](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L505) |
+| `renders.days_since.start_date` | Start Date | English | [line 507](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L507) |
+| `renders.days_since.title` | Days Since... | English | [line 508](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L508) |
+| `renders.dropbox_photo_album.add_images` | Please add images to your Dropbox account under /Apps/usetrmnl.com | English | [line 510](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L510) |
+| `renders.email_meter.average_response_time` | Avg Response Time | English | [line 524](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L524) |
+| `renders.email_meter.messages_received` | Messages Received | English | [line 525](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L525) |
+| `renders.email_meter.messages_sent` | Messages Sent | English | [line 526](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L526) |
+| `renders.email_meter.recipients` | Recipients | English | [line 527](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L527) |
+| `renders.email_meter.senders` | Senders | English | [line 528](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L528) |
+| `renders.ethereum_wallet_balance.change_7_days` | 7 day change | English | [line 547](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L547) |
+| `renders.ethereum_wallet_balance.change_90_days` | 90 day change | English | [line 548](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L548) |
+| `renders.ethereum_wallet_balance.title` | Ethereum Wallet | English | [line 549](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L549) |
+| `renders.etsy.data_unavailable` | Etsy data unavailable | English | [line 552](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L552) |
+| `renders.etsy.fulfilled_orders` | Fulfilled Orders | English | [line 553](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L553) |
+| `renders.etsy.pending_orders` | Pending Orders | English | [line 554](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L554) |
+| `renders.etsy.periods.comparison` | Comparison | English | [line 556](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L556) |
+| `renders.etsy.periods.current` | Current | English | [line 557](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L557) |
+| `renders.etsy.total_sales` | Total Sales | English | [line 558](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L558) |
+| `renders.fera.average_rating` | Avg. Rating | English | [line 560](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L560) |
+| `renders.fera.products` | Products | English | [line 561](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L561) |
+| `renders.fera.reviews` | Reviews | English | [line 562](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L562) |
+| `renders.fera.verified` | Verified | English | [line 563](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L563) |
+| `renders.gaffa.no_articles` | No articles yet | English | [line 565](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L565) |
+| `renders.gaffa.waiting_for_feed` | Waiting for Gaffa to process your news feed... | English | [line 566](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L566) |
+| `renders.github_commit_graph.average_per_day` | Average per day | English | [line 568](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L568) |
+| `renders.github_commit_graph.contributions` | Contributions | English | [line 569](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L569) |
+| `renders.github_commit_graph.contributions_last_year` | Contributions in last year | English | [line 570](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L570) |
+| `renders.github_commit_graph.current_streak` | Current streak | English | [line 571](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L571) |
+| `renders.github_commit_graph.longest_streak` | Longest streak | English | [line 572](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L572) |
+| `renders.github_commit_graph.most_in_a_day` | Most in a day | English | [line 573](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L573) |
+| `renders.github_commit_graph.board.per_day` | / day | English | [line 575](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L575) |
+| `renders.github_commit_graph.board.per_year` | / year | English | [line 576](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L576) |
+| `renders.github_commits.title` | Recent Commits | English | [line 578](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L578) |
+| `renders.github_contributor_summary.commits_last_week` | Commits Last Week | English | [line 580](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L580) |
+| `renders.github_contributor_summary.last_week` | Last Week | English | [line 581](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L581) |
+| `renders.github_contributor_summary.lifetime` | Lifetime | English | [line 582](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L582) |
+| `renders.github_contributor_summary.lifetime_commits` | Lifetime Commits | English | [line 583](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L583) |
+| `renders.github_contributor_summary.title` | Contributors Summary | English | [line 584](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L584) |
+| `renders.github_contributor_summary.user` | User | English | [line 585](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L585) |
+| `renders.google_photos.expired.message` | Google access expired. Reselect your photos in plugin settings. | English | [line 588](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L588) |
+| `renders.google_photos.expired.title` | Photos Need Reselecting | English | [line 589](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L589) |
+| `renders.google_photos.not_connected.message` | Pick photos in plugin settings to get started. | English | [line 591](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L591) |
+| `renders.google_photos.not_connected.title` | No Photos Selected | English | [line 592](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L592) |
+| `renders.google_photos.reconnect.message` | Your Google account needs reconnecting in plugin settings. | English | [line 594](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L594) |
+| `renders.google_photos.reconnect.title` | Reconnect Google | English | [line 595](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L595) |
+| `renders.gumroad_analytics.sales_count` | Sales Count | English | [line 597](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L597) |
+| `renders.gumroad_analytics.sales_value` | Sales Value | English | [line 598](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L598) |
+| `renders.hacker_news.by` | by %{author} | English | [line 600](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L600) |
+| `renders.hacker_news.votes.one` | %{score} vote | English | [line 602](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L602) |
+| `renders.hacker_news.votes.other` | %{score} votes | English | [line 603](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L603) |
+| `renders.hubspot.via` | via %{user} | English | [line 608](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L608) |
+| `renders.huckleberry.awake` | Awake | English | [line 610](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L610) |
+| `renders.huckleberry.since` | since %{time} | English | [line 611](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L611) |
+| `renders.huckleberry.sleeping` | Sleeping | English | [line 612](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L612) |
+| `renders.kickstarter.from_country` | from %{country} | English | [line 614](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L614) |
+| `renders.kickstarter.funded` | %{amount} funded | English | [line 615](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L615) |
+| `renders.letterboxd.empty.diary` | No diary entries yet. Log a film on Letterboxd to see it here. | English | [line 618](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L618) |
+| `renders.letterboxd.empty.friends` | No recent activity from people you follow. | English | [line 619](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L619) |
+| `renders.letterboxd.rewatch` | rewatch | English | [line 620](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L620) |
+| `renders.linkedin_page.metrics.reactions` | Reactions | English | [line 629](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L629) |
+| `renders.lunch_money.assets` | Assets | English | [line 637](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L637) |
+| `renders.lunch_money.liabilities` | Liabilities | English | [line 638](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L638) |
+| `renders.lunch_money.month_change.one` | %{count}-Month Change | English | [line 640](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L640) |
+| `renders.lunch_money.month_change.other` | %{count}-Month Change | English | [line 641](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L641) |
+| `renders.lunch_money.net_worth` | Net Worth | English | [line 642](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L642) |
+| `renders.mailchimp_analytics.clicks` | Clicks | English | [line 644](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L644) |
+| `renders.mailchimp_analytics.emails_sent` | Emails Sent | English | [line 645](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L645) |
+| `renders.mailchimp_analytics.growth_history` | Mailchimp Growth History | English | [line 646](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L646) |
+| `renders.mailchimp_analytics.hard_bounce` | Hard Bounce | English | [line 647](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L647) |
+| `renders.mailchimp_analytics.open_rate` | Open Rate | English | [line 648](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L648) |
+| `renders.mailchimp_analytics.soft_bounce` | Soft Bounce | English | [line 649](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L649) |
+| `renders.mailchimp_analytics.subscribers` | Subscribers | English | [line 650](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L650) |
+| `renders.mailchimp_analytics.unique_opens` | Unique Opens | English | [line 651](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L651) |
+| `renders.mailchimp_analytics.unsubscribers` | Unsubscribers | English | [line 652](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L652) |
+| `renders.managed_display.needs_setup.description` | Assign this device to a room in your TRMNL apps. | English | [line 655](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L655) |
+| `renders.managed_display.needs_setup.title` | Set up this display | English | [line 656](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L656) |
+| `renders.motivational_quote.title` | Motivational Quote | English | [line 658](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L658) |
+| `renders.motivational_quote.title_short` | Quote of the day! | English | [line 659](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L659) |
+| `renders.nano_banana_dashboard.generation_failed` | Generation Failed | English | [line 661](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L661) |
+| `renders.poetry_today.by_author` | by %{author} | English | [line 663](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L663) |
+| `renders.poetry_today.title` | Poem of the Day | English | [line 664](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L664) |
+| `renders.polymarket.comments.one` | %{comments} comment | English | [line 667](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L667) |
+| `renders.polymarket.comments.other` | %{comments} comments | English | [line 668](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L668) |
+| `renders.polymarket.volume_bet` | %{volume} bet | English | [line 669](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L669) |
+| `renders.postmark_analytics.bounce_rate` | Bounce Rate | English | [line 671](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L671) |
+| `renders.postmark_analytics.bounced` | Bounced | English | [line 672](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L672) |
+| `renders.postmark_analytics.clicks` | Clicks | English | [line 673](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L673) |
+| `renders.postmark_analytics.emails_sent` | Emails Sent | English | [line 674](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L674) |
+| `renders.postmark_analytics.errors` | Errors | English | [line 675](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L675) |
+| `renders.postmark_analytics.open_rate` | Open Rate | English | [line 676](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L676) |
+| `renders.postmark_analytics.spam_complaints` | Spam Complaints | English | [line 677](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L677) |
+| `renders.postmark_analytics.unique_opens` | Unique Opens | English | [line 678](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L678) |
+| `renders.private_plugin.view_not_available` | %{view} view not available. | English | [line 680](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L680) |
+| `renders.product_hunt.votes.one` | %{votes} vote | English | [line 683](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L683) |
+| `renders.product_hunt.votes.other` | %{votes} votes | English | [line 684](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L684) |
+| `renders.profit_well.active_customers` | Active Customers | English | [line 686](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L686) |
+| `renders.profit_well.churned_customers` | Churned Customers | English | [line 687](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L687) |
+| `renders.profit_well.new_churned_revenue` | New Churned Revenue | English | [line 688](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L688) |
+| `renders.profit_well.new_customers` | New Customers | English | [line 689](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L689) |
+| `renders.profit_well.new_recurring_revenue` | New Recurring Revenue | English | [line 690](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L690) |
+| `renders.profit_well.recurring_revenue` | Recurring Revenue | English | [line 691](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L691) |
+| `renders.purpleair.current_humidity` | Current Humidity | English | [line 693](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L693) |
+| `renders.purpleair.current_temperature` | Current Temperature | English | [line 694](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L694) |
+| `renders.readwise.by_author` | by %{author} | English | [line 696](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L696) |
+| `renders.reddit.only_posts_available.one` | Only %{count} post available for this time period | English | [line 699](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L699) |
+| `renders.reddit.only_posts_available.other` | Only %{count} posts available for this time period | English | [line 700](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L700) |
+| `renders.reddit.sorted_posts` | %{sort} posts | English | [line 701](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L701) |
+| `renders.reddit.via_author` | via u/%{author} | English | [line 702](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L702) |
+| `renders.reddit.votes.one` | %{votes} vote | English | [line 704](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L704) |
+| `renders.reddit.votes.other` | %{votes} votes | English | [line 705](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L705) |
+| `renders.salesforce.via_user` | via %{user} | English | [line 707](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L707) |
+| `renders.shopify.comparison` | Comparison | English | [line 710](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L710) |
+| `renders.shopify.current` | Current | English | [line 711](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L711) |
+| `renders.shopify.fulfilled_orders` | Fulfilled Orders | English | [line 712](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L712) |
+| `renders.shopify.pending_orders` | Pending Orders | English | [line 713](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L713) |
+| `renders.shopify.total_sales` | Total Sales | English | [line 714](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L714) |
+| `renders.shopify.versus` | (vs %{amount}) | English | [line 715](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L715) |
+| `renders.shopping_list.title` | Shopping List | English | [line 717](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L717) |
+| `renders.square_pos.total_payments` | Total Payments | English | [line 719](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L719) |
+| `renders.stock_price.daily_change` | Daily Change | English | [line 721](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L721) |
+| `renders.stock_price.title` | Stock Prices | English | [line 722](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L722) |
+| `renders.theme_sample.all_components` | All components | English | [line 724](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L724) |
+| `renders.theme_sample.color_art` | Color art | English | [line 725](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L725) |
+| `renders.theme_sample.first_row` | First row | English | [line 726](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L726) |
+| `renders.theme_sample.gray_art` | Gray art | English | [line 727](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L727) |
+| `renders.theme_sample.gray_text` | Gray text | English | [line 728](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L728) |
+| `renders.theme_sample.item_description` | Secondary description text sits here. | English | [line 729](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L729) |
+| `renders.theme_sample.item_with_meta` | Item with meta rail | English | [line 730](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L730) |
+| `renders.theme_sample.labels.filled` | Filled | English | [line 732](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L732) |
+| `renders.theme_sample.labels.gray` | Gray | English | [line 733](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L733) |
+| `renders.theme_sample.labels.inverted` | Inverted | English | [line 734](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L734) |
+| `renders.theme_sample.labels.outline` | Outline | English | [line 735](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L735) |
+| `renders.theme_sample.labels.underlined` | Underlined | English | [line 736](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L736) |
+| `renders.theme_sample.progress_bar` | Progress bar | English | [line 737](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L737) |
+| `renders.theme_sample.progress_bar_small` | Small, emphasis 2 | English | [line 738](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L738) |
+| `renders.theme_sample.progress_dots` | Progress dots | English | [line 739](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L739) |
+| `renders.theme_sample.red_text` | Red text | English | [line 740](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L740) |
+| `renders.theme_sample.second_row` | Second row | English | [line 741](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L741) |
+| `renders.theme_sample.table` | Table | English | [line 742](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L742) |
+| `renders.theme_sample.title` | Theme Sample | English | [line 743](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L743) |
+| `renders.theme_sample.value` | Value | English | [line 744](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L744) |
+| `renders.todo_list.title` | Todo List | English | [line 746](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L746) |
+| `renders.todolist.due` | due %{date} | English | [line 748](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L748) |
+| `renders.todolist.no_tasks` | No tasks to show | English | [line 749](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L749) |
+| `renders.todolist.tasks` | Tasks | English | [line 750](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L750) |
+| `renders.todolist.days_overdue.one` | %{count} day ago | English | [line 752](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L752) |
+| `renders.todolist.days_overdue.other` | %{count} days ago | English | [line 753](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L753) |
+| `renders.upcoming_movies.release_date` | Release Date: %{date} | English | [line 755](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L755) |
+| `renders.upcoming_movies.title` | Movies | English | [line 756](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L756) |
+| `renders.webhook_image.no_image` | No Image | English | [line 758](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L758) |
+| `renders.webhook_image.no_image_hint` | Upload an image to display it here. | English | [line 759](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L759) |
+| `renders.webhook_image.title` | Webhook Image | English | [line 760](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L760) |
+| `renders.wiki_random_article.article_of_the_day` | Article of the day | English | [line 762](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L762) |
+| `renders.workflowy.no_items` | No items to display | English | [line 780](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L780) |
+| `renders.youtube_analytics.view_through_rate` | View Through Rate | English | [line 789](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L789) |
+| `renders.plugin_stopped.title` | %{name} stopped updating | English | [line 846](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L846) |
+| `renders.plugin_stopped.message` | Last updated %{date}. Fix it at trmnl.com | English | [line 847](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L847) |
+| `renders.plugin_stopped.message_undated` | This screen is out of date. Fix it at trmnl.com | English | [line 848](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L848) |
+| `renders.google_search_console.metrics.change` | Change | English | [line 855](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L855) |
+| `renders.google_search_console.no_rows` | Nothing to show for this period | English | [line 859](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/plugin_renders/zh-HK.yml#L859) |
